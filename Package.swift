@@ -10,8 +10,8 @@ let package = Package(
 			targets: ["GXSuperAppSandboxWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.0"),
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXSuperApp.git", exact: "5.0.0")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.4"),
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXSuperApp.git", exact: "5.0.4")
 	],
 	targets: [
 		.target(name: "GXSuperAppSandboxWrapper",
@@ -23,8 +23,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXSuperAppSandbox",
-			url: "https://pkgs.genexus.dev/iOS/releases/GXSuperAppSandbox-5.0.0.xcframework.zip",
-			checksum: "643cff58fafd070251e63460d84aad14365a95f0fc4b0da810c2866e407fe443"
+			url: "https://pkgs.genexus.dev/iOS/releases/GXSuperAppSandbox-5.0.4.xcframework.zip",
+			checksum: "d322771af521251859ffeea3709ae38b23ecaa6b895adff09d2d6b49c650dac2"
 		)
 	]
 )
